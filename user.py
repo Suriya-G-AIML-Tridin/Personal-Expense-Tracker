@@ -1,8 +1,5 @@
-from file_handler import read_file, save_file
-
-USER_FILE = "users.txt"
-
-
+from file_handler import read_file, save_file;
+USER_FILE = "users.csv";
 class User:
     def __init__(self, name, mobile, email=""):
         self.name = name
@@ -14,7 +11,7 @@ class User:
 
 
 def create_profile():
-    print("\nCREATE USER PROFILE")
+    print("\nCreate User Profile")
     name = input("Enter your name: ").strip()
     mobile = input("Enter your 10-digit mobile number: ").strip()
     email = input("Enter email (optional): ").strip()
@@ -40,7 +37,7 @@ def create_profile():
 
 
 def view_profile(user):
-    print("\nUSER PROFILE")
+    print("\nUser Profile")
     print("Name:", user[0])
     print("Mobile:", user[1])
     print("Email:", user[2] if len(user) > 2 else "")

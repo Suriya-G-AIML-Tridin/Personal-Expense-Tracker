@@ -4,7 +4,7 @@ from income import INCOME_FILE
 from expense import EXPENSE_FILE, categories
 from budget import get_budget
 
-REPORT_FILE = "reports.txt"
+REPORT_FILE = "reports.csv"
 
 
 class ReportGenerator:

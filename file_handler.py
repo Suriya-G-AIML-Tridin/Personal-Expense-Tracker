@@ -1,4 +1,5 @@
 import os
+import csv
 
 DATA_FOLDER = os.path.join(os.path.dirname(__file__), "data")
 
@@ -13,11 +14,10 @@ def read_file(filename):
     path = get_file_path(filename)
 
     try:
-        with open(path, "r", encoding="utf-8") as file:
-            for line in file:
-                line = line.strip()
-                if line:
-                    records.append(line.split("|"))
+        with open(path, "r", newline="", encoding="utf-8") as file:
+            reader = csv.reader(file)
+            records = [record for record in reader if record]
+
     except FileNotFoundError:
         pass
 
@@ -26,16 +26,16 @@ def read_file(filename):
 
 def save_file(filename, record):
     path = get_file_path(filename)
-    clean_record = [str(value).replace("|", "/").replace("\n", " ") for value in record]
 
-    with open(path, "a", encoding="utf-8") as file:
-        file.write("|".join(clean_record) + "\n")
+
+    with open(path, "a", newline="", encoding="utf-8") as file:
+        writer = csv.writer(file)
+        writer.writerow(record)
 
 
 def update_file(filename, records):
     path = get_file_path(filename)
 
-    with open(path, "w", encoding="utf-8") as file:
-        for record in records:
-            clean_record = [str(value).replace("|", "/").replace("\n", " ") for value in record]
-            file.write("|".join(clean_record) + "\n")
+    with open(path, "w", newline="", encoding="utf-8") as file:
+        writer = csv.writer(file)
+        writer.writerows(records)

@@ -2,8 +2,7 @@ from file_handler import read_file, save_file, update_file
 from date_functions import get_report_month
 from exceptions import InvalidBudgetError
 
-BUDGET_FILE = "budget.txt"
-
+BUDGET_FILE = "budget.csv"
 
 class Budget:
     def __init__(self, mobile, month, amount):

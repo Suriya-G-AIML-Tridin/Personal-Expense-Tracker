@@ -1,10 +1,7 @@
-from user import start_application
-from expense_tracker import ExpenseTracker
-
-
+from user import start_application;
+from expense_tracker import ExpenseTracker;
 def main():
-    print("WELCOME TO PERSONAL EXPENSE TRACKER")
-
+    print("PERSONALEXPENSETRACKER");
     while True:
         user = start_application()
 
