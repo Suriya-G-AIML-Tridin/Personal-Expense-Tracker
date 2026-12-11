@@ -4,10 +4,9 @@ Developed By: SURIYA.G
 
 Project Description:
 Personal Expense Tracker is a Python-based application used to manage personal income and expenses. Users can log in using their mobile number and maintain their individual financial records.
-The application helps users add income, record expenses, manage transactions, calculate GST, and monitor monthly financial activities.
+The application helps users add income, record expenses, manage transactions, calculate GST and monitor monthly financial activities.
 
 Features:
-
 1. User Login using Mobile Number
 2. Add and View Income
 3. Add and View Expenses
@@ -31,7 +30,7 @@ Technologies Used:
 
 - Python
 - File Handling
-- CSV and Text Files
+- CSV Files
 - Exception Handling
 
 Project Benefits:
