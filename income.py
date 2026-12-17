@@ -20,7 +20,7 @@ def get_monthly_income(mobile, month):
     return total
 
 def add_income(mobile):
-    print("\nAdd INCOME")
+    print("\nAdd Income")
 
     date = get_date()
 
@@ -58,7 +58,7 @@ def add_income(mobile):
 def display_income(mobile):
     records = get_income_records(mobile)
 
-    print("\nINCOME RECORDS")
+    print("\nIncome Records")
 
     if not records:
         print("No income records found.")

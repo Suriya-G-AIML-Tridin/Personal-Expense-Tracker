@@ -1,4 +1,4 @@
-from file_handler import read_file, save_file;
+from file_handler import read_file,save_file;
 USER_FILE = "users.csv";
 class User:
     def __init__(self, name, mobile, email=""):
@@ -13,8 +13,8 @@ class User:
 def create_profile():
     print("\nCreate User Profile")
     name = input("Enter your name: ").strip()
-    mobile = input("Enter your 10-digit mobile number: ").strip()
-    email = input("Enter email (optional): ").strip()
+    mobile = input("Enter your mobile number: ").strip()
+    email = input("Enter email: ").strip()
 
     if name == "":
         print("Name cannot be empty.")
@@ -59,7 +59,7 @@ def start_application():
         users = read_file(USER_FILE)
 
         if not users:
-            print("\nNo profile found. Please create a profile.")
+            print("\nNo profile found.Please create a profile.")
             user = create_profile()
             if user is not None:
                 return user

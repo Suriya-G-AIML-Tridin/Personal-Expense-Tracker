@@ -60,7 +60,7 @@ def show_budget_status(mobile):
 
     remaining = amount - expenses
     percentage = (expenses / amount) * 100
-    print("\nBUDGET STATUS")
+    print("\nBudget Status")
     print("Month:", month)
     print("Monthly Budget:", round(amount, 2))
     print("Total Expenses:", round(expenses, 2))

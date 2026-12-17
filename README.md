@@ -50,8 +50,6 @@ README.md
 nstallation and Setup
 
 1.Clone the Repository
-bash
-git clone https://github.com/suriyatridin-aiml/Personal-Expense-Tracker.git
 2.Navigate to the Project Folder
 bash
 cd PET
@@ -73,4 +71,3 @@ The main objective of this project is to develop a simple and user-friendly fina
 Author
 Suriya.G
 
-GitHub Profile: https://github.com/suriyatridin-aiml

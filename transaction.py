@@ -101,7 +101,7 @@ def display_all_transactions(mobile):
 
     found = False
 
-    print("\nALL TRANSACTIONS")
+    print("\nAll Transactions")
 
     for filename, transaction_type in [
         (INCOME_FILE, "Income"),

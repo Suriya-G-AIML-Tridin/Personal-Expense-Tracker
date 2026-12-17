@@ -8,7 +8,7 @@ def get_date():
             return date
 
         except ValueError:
-            print("Invalid date. Example: 03-12-2026")
+            print("Invalid date,enter the date using -")
 
 
 def get_month(date):

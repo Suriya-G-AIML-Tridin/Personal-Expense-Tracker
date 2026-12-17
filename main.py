@@ -1,10 +1,10 @@
 from user import start_application;
 from expense_tracker import ExpenseTracker;
 def main():
-    print("PERSONALEXPENSETRACKER");
+    print("PERSONAL EXPENSE TRACKER");
     while True:
         user = start_application()
-
+        
         if user is None:
             print("Thank you for using the application.")
             break

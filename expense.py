@@ -1,4 +1,3 @@
-
 from file_handler import read_file, save_file
 from date_functions import get_date, get_month
 from income import get_monthly_income
@@ -53,7 +52,7 @@ def add_expense(mobile):
 
     date = get_date()
     month = get_month(date)
-
+    
     income = get_monthly_income(mobile, month)
 
     if income <= 0:
